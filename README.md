@@ -14,8 +14,3 @@ assets/images/    certificates, portrait, project photos
 assets/video/     project demo
 ```
 
-## Update marks / CGPA
-Open `js/data.js`, find `academics`, and fill `marks:''` for each subject and `cgpa:''`.
-
-## Run locally
-`python3 -m http.server` then open http://localhost:8000
