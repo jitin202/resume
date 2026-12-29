@@ -1,6 +1,6 @@
 # Jitin Ruhela — Portfolio
 
-Personal portfolio: a scroll-driven 3D point-cloud scene (Three.js) with my certificates, Arduino project and browser games.
+Personal portfolio: a scroll-driven 3D point-cloud scene (Three.js).
 
 Live: https://jitin202.github.io/resume/
 
